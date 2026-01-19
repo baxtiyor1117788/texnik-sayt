@@ -1,0 +1,237 @@
+a<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">TechStore</div>
+    <nav class="nav">
+        <a href="#">Главная</a>
+        <a href="#">Товары</a>
+        <a href="#">Контакты</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Магазин современной техники</h1>
+    <p>Смартфоны, ноутбуки, аксессуары и умные устройства</p>
+</section>
+
+<section class="products">
+    <!-- Поиск -->
+    <div class="search-bar">
+        <input type="text" id="search" placeholder="Поиск товаров...">
+        <i class="fas fa-search search-icon"></i>
+    </div>
+
+    <!-- Фильтры категорий -->
+    <div class="category-filters">
+        <button class="filter-btn active" data-category="all">Все</button>
+        <button class="filter-btn" data-category="phone">Смартфоны</button>
+        <button class="filter-btn" data-category="laptop">Ноутбуки</button>
+        <button class="filter-btn" data-category="accessory">Аксессуары</button>
+        <button class="filter-btn" data-category="wearable">Гаджеты</button>
+    </div>
+
+    <h2>Популярные товары</h2>
+
+    <div class="product-grid">
+
+        <!-- Смартфоны -->
+        <a href="product.html" class="product-link" data-category="phone">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/phone.jpg" alt="">
+                </div>
+                <h3>Смартфон X Pro</h3>
+                <p>6.7", 128 ГБ, камера 48 МП</p>
+                <p class="price">89 990 ₽</p>
+            </div>
+        </a>
+
+        <!-- Ноутбуки -->
+        <a href="product.html" class="product-link" data-category="laptop">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="ultrabook.webp" alt="">
+                </div>
+                <h3>Ноутбук UltraBook</h3>
+                <p>Intel i7, 16 ГБ RAM, SSD 512 ГБ</p>
+                <p class="price">12.599.000 sum</p>
+            </div>
+        </a>
+
+        <!-- Аксессуары -->
+        <a href="product.html" class="product-link" data-category="accessory">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="airpods.webp" alt="">
+                </div>
+                <h3>Беспроводные наушники</h3>
+                <p>Шумоподавление, 24 часа работы</p>
+                <p class="price">14 990 ₽</p>
+            </div>
+        </a>
+
+        <!-- Гаджеты -->
+        <a href="product.html" class="product-link" data-category="wearable">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="цфеср.jfif" alt="img">
+                </div>
+                <h3>Умные часы</h3>
+                <p>Пульс, сон, уведомления</p>
+                <p class="price">399.000 sum</p>
+            </div>
+        </a>
+
+        <!-- Остальные товары -->
+        <a href="product.html" class="product-link" data-category="accessory">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/mouse.jpg" alt="">
+                </div>
+                <h3>Игровая мышь</h3>
+                <p>RGB, 16000 DPI</p>
+                <p class="price">4 990 ₽</p>
+            </div>
+        </a>
+
+        <a href="product.html" class="product-link" data-category="accessory">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/keyboard.jpg" alt="">
+                </div>
+                <h3>Клавиатура механическая</h3>
+                <p>Подсветка, синие свитчи</p>
+                <p class="price">6 990 ₽</p>
+            </div>
+        </a>
+
+        <a href="product.html" class="product-link" data-category="phone">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/tablet.jpg" alt="">
+                </div>
+                <h3>Планшет TabPro</h3>
+                <p>10", 64 ГБ, Android</p>
+                <p class="price">25 990 ₽</p>
+            </div>
+        </a>
+
+        <a href="product.html" class="product-link" data-category="accessory">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/speaker.jpg" alt="">
+                </div>
+                <h3>Bluetooth колонка</h3>
+                <p>20 Вт, 12 часов работы</p>
+                <p class="price">5 490 ₽</p>
+            </div>
+        </a>
+
+        <a href="product.html" class="product-link" data-category="laptop">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/monitor.jpg" alt="">
+                </div>
+                <h3>Монитор UltraView</h3>
+                <p>27", 144Hz, Full HD</p>
+                <p class="price">39 990 ₽</p>
+            </div>
+        </a>
+
+        <a href="product.html" class="product-link" data-category="accessory">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/headset.jpg" alt="">
+                </div>
+                <h3>Геймерский гарнитур</h3>
+                <p>7.1 Surround, RGB</p>
+                <p class="price">12 990 ₽</p>
+            </div>
+        </a>
+
+        <a href="product.html" class="product-link" data-category="accessory">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/charger.jpg" alt="">
+                </div>
+                <h3>Быстрое зарядное устройство</h3>
+                <p>30W, USB-C</p>
+                <p class="price">1 990 ₽</p>
+            </div>
+        </a>
+
+        <a href="product.html" class="product-link" data-category="accessory">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/ssd.jpg" alt="">
+                </div>
+                <h3>SSD накопитель 1ТБ</h3>
+                <p>NVMe, высокая скорость</p>
+                <p class="price">9 990 ₽</p>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<footer class="footer">
+    © 2026 TechStore — магазин техники
+</footer>
+
+<!-- JS -->
+<script>
+    const searchInput = document.getElementById('search');
+    const products = document.querySelectorAll('.product-link');
+
+    // Фильтр по поиску
+    searchInput.addEventListener('input', function() {
+        const query = this.value.toLowerCase();
+        products.forEach(product => {
+            const title = product.querySelector('h3').textContent.toLowerCase();
+            product.style.display = title.includes(query) ? 'block' : 'none';
+        });
+    });
+
+    // Фильтр по категориям
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            filterButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const category = btn.dataset.category;
+            products.forEach(product => {
+                const productCategory = product.dataset.category;
+                product.style.display = (category === 'all' || productCategory === category) ? 'block' : 'none';
+            });
+        });
+    });
+
+    // Анимация появления карточек при скролле
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting) {
+                entry.target.classList.add('show');
+            }
+        });
+    }, {threshold: 0.1});
+
+    document.querySelectorAll('.product-card').forEach(card => {
+        observer.observe(card);
+    });
+</script>
+
+</body>
+</html>
+
+
+
+
+
